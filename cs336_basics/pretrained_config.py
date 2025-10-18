@@ -6,15 +6,15 @@ class PretrainedConfig():
     # project
     project_name: str
     # data parameter
-    vocab_path: str
-    merges_path: str
-    special_tokens: list[str]
     train_path: str
     valid_path: str
+    vocab_path: str = None
+    merges_path: str = None
+    special_tokens: list[str] = None
 
     # model parameter (7.2 TinyStories)
     base_batch_size: int = 32
-    batch_size: int = 64 # 
+    batch_size: int = 32 # 
     vocab_size: int = 10000
     context_length: int = 256
     d_model: int = 512

@@ -6,8 +6,8 @@ from tqdm import tqdm
 # ==========================
 # 1. 配置
 # ==========================
-input_path = "data/owt_train.txt"
-output_path = "save/owt_train_tokens.npy"
+input_path = "data/owt_valid.txt"
+output_path = "save/owt_valid_tokens.npy"
 seq_len = 512
 chunk_size = 1000
 dtype = np.int32
